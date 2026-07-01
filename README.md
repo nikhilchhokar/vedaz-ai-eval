@@ -64,6 +64,7 @@ python -m venv venv
 
 # Install required pipeline dependencies
 pip install -r requirements.txt
+```
 2. Configure Environment Keys
 Create a local .env configuration file inside your project root directory path:
 
@@ -74,12 +75,14 @@ MODEL_NAME="deepseek-r1:8b"
 3. Spin Up Your Local Inference Engine
 Ensure Ollama is running on your machine and download the target model:
 
-PowerShell
+```PowerShell
 ollama run deepseek-r1:8b
+```
 4. Trigger the Entire Data Engineering Pipeline
 Execute the top-level pipeline orchestrator driver:
-PowerShell
+```PowerShell
 python run_pipeline.py
+```
 📂 Exported System Reporting Artifacts
 Upon a successful execution pipeline run, the architecture automatically saves the following production reports inside the /generated path:
 
