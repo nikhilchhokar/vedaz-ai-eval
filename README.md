@@ -67,11 +67,12 @@ pip install -r requirements.txt
 ```
 2. Configure Environment Keys
 Create a local .env configuration file inside your project root directory path:
-
+```powershell
 Ini, TOML
 TOGETHER_API_KEY="ollama-local"
 BASE_URL="http://localhost:11434/v1"
 MODEL_NAME="deepseek-r1:8b"
+```
 3. Spin Up Your Local Inference Engine
 Ensure Ollama is running on your machine and download the target model:
 
